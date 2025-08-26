@@ -1,30 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="[Your Name] - [Your Professional Title and Specialization]">
-    <title>[Your Name] | [Your Professional Title]</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Abdulrahman Al-Nachar | Software developer"
+    />
+    <title>Abdulrahman Al-Nachar | Software developer</title>
+  </head>
+  <body>
     <!-- TODO: Add header with your name, professional title, and navigation -->
-    <!-- Navigation should link to: #about, #skills, #contact -->
+    <header>
+      <h1>Abdul Al-Nachar</h1>
+      <p>Transitioning into Software development.</p>
+      <nav>
+        <ul>
+          <!-- Navigation should link to: #about, #skills, #contact -->
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
     <!-- TODO: Add main element -->
-    
-        <!-- TODO: Add About section with id="about" -->
+    <main>
+      <!-- TODO: Add About section with id="about" -->
+      <section id="about">
         <!-- Include: h2 "About Me", professional photo with alt text, 2-3 paragraphs about yourself -->
-        
-        <!-- TODO: Add Skills section with id="skills" -->
+        <h2>About Me</h2>
+        <img src="./photo.png" alt="Professional photo" />
+        <p style="font-size: 10px">
+          this is a placeholder image this is not me will update later
+        </p>
+
+        <p>
+          I’m a senior computer science student who’s still learning and growing
+          every day. I’ve worked on projects from web apps to machine learning,
+          and I’m excited to keep building my skills while working toward
+          becoming a software developer.
+        </p>
+      </section>
+
+      <!-- TODO: Add Skills section with id="skills" -->
+      <section id="skills">
         <!-- Include: h2 "Skills & Experience", multiple h3 categories with organized lists -->
-        
-        <!-- TODO: Add Contact section with id="contact" -->
+        <h2>Skills & Experience</h2>
+        <h3>Software development (skills & languages learned)</h3>
+        <ul id="software-skills">
+          <li>Front-end development(HTML, CSS, JavaScript, Git commands)</li>
+          <li>Python</li>
+          <li>C++</li>
+          <li>Java</li>
+        </ul>
+        <h3>Professional Skills</h3>
+        <ul id="professional-skills">
+          <li>Sales (from my past work experience)</li>
+          <li>Working in a team</li>
+          <li>Problem solving and critical thinking</li>
+          <li>Attention to detail</li>
+          <li>Building front-end websites</li>
+        </ul>
+        <h3>Currently learning</h3>
+        <ul id="currently-learning">
+          <li>Full stack development</li>
+          <li>building full stack applications</li>
+          <li>finishing my CS degree</li>
+        </ul>
+      </section>
+      <!-- TODO: Add Contact section with id="contact" -->
+      <section id="contact">
         <!-- Include: h2 "Let's Connect", social media links (email, LinkedIn, GitHub), and message form -->
+        <h2>Let's Connect</h2>
+        <ul>
+          <li>
+            <b>Email:</b>
+            <a href="alnacharcs99@gmail.com">alnacharcs99@gmail.com</a>
+          </li>
+          <li>
+            <b>LinkedIn: </b
+            ><a href="https://www.linkedin.com/in/alnachar1999/" target="_blank"
+              >www.linkedin.com/in/alnachar1999/</a
+            >
+          </li>
+          <li>
+            <b>GitHub: </b
+            ><a href="github.com/nachar99" target="_blank"
+              >github.com/nachar99</a
+            >
+          </li>
+        </ul>
+        <h3>Send me a message</h3>
         <!-- Form should have: name, email, message fields and submit button -->
-        
-    <!-- TODO: Close main element -->
-    
+        <form method="post">
+          <label for="sender-name">Your Name:</label>
+          <input type="text" id="sender-name" name="name" required />
+          <label for="sender-email">Your Email;</label>
+          <input type="email" id="sender-email" name="email" required />
+          <label for="sender-message">Message:</label>
+          <textarea
+            id="sender-message"
+            name="message"
+            rows="4"
+            placeholder="I'd love to hear from you..."
+          ></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+      <!-- TODO: Close main element -->
+    </main>
     <!-- TODO: Add footer with copyright and personal tagline -->
-    
-</body>
+    <footer id="copyright">
+      <p>© 2025 Abdulrahman Al-Nachar.- Learning one day at a time.</p>
+    </footer>
+  </body>
 </html>
